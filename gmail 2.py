@@ -6,6 +6,8 @@ import google.auth
 from googleapiclient.discovery import build
 from googleapiclient.errors import HttpError
 
+import utils.transport
+import utils.session
 def get_credentials():
     try:
         creds, _ = google.auth.default()
